@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="name">My extension</string>
+    <string name="greeting">Hello from my extension</string>
+</resources>

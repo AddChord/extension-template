@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+libs/*.jar
+
+# Never commit a signing key or its passwords.
+signing.properties
+*.jks
+*.keystore
